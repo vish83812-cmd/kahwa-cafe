@@ -1,0 +1,6 @@
+{
+  "name": "Kahwa Raw Cafe",
+  "description": "A premium, Middle Eastern-inspired specialty coffee, raw desserts, and late-night cafe experience in Edmonton.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
